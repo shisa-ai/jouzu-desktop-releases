@@ -4,7 +4,7 @@ Jouzu Desktop is a desktop app for [Jouzu](https://www.npmjs.com/package/jouzu),
 agent: chat with it in your own folders, approve what it does, and see which files it changed.
 It runs on Windows, macOS and Linux.
 
-This repository holds the installers, the update feeds the app reads, and bug reports. It
+This repository holds the installers, the update feed the app reads, and bug reports. It
 contains no source code.
 
 ## Download
@@ -19,12 +19,10 @@ Get the installer from the
 | Linux (x64) | `JouzuDesktop_<version>_amd64.AppImage` |
 | Debian, Ubuntu (x64) | `JouzuDesktop_<version>_amd64.deb` |
 
-If that page has no release yet, the first one has not been published here. Versions ending in
-`-rc.N` are test builds; find them under
-[all releases](https://github.com/shisa-ai/jouzu-desktop-releases/releases).
+If that page has no release yet, the first one has not been published here.
 
-The app checks for updates itself. The `desktop-update` and `desktop-update-qa` releases are
-the feeds it reads, not downloads.
+The app checks for updates itself. The `desktop-update` release is the feed it reads, not a
+download.
 
 ## Report a bug
 
